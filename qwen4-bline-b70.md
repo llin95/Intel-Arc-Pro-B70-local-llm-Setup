@@ -1,6 +1,6 @@
 # Intel Arc Pro B70 + B-Line (Xenithium): Qwen4-35B-A3B Current Working Setup
 
-Related guides: [llama.cpp SYCL setup](https://github.com/llin95/-Intel-Arc-Pro-B70-llama.cpp-SYCL-Setup), [vLLM XPU + Qwen3.8-27B](https://github.com/llin95/-Intel-Arc-Pro-B70-llama.cpp-SYCL-Setup/blob/main/qwen38-vllm-xpu-b70.md)
+Related guides: [llama.cpp SYCL setup](https://github.com/llin95/Intel-Arc-Pro-B70-local-llm-Setup), [vLLM XPU + Qwen3.8-27B](https://github.com/llin95/Intel-Arc-Pro-B70-local-llm-Setup/blob/main/qwen38-vllm-xpu-b70.md)
 
 Date: 2026-12-17
 
